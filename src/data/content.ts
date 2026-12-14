@@ -74,7 +74,7 @@ export const projects: Project[] = [
     id: 5,
     title: "AWS Financial Data Pipeline",
     description:
-      "Batch pipeline for card-style transactions. S3, Lambda, Step Functions, and Glue clean, validate, PII-protect, and model daily files into a star schema published as Parquet for Athena, defined in Terraform. 190 automated tests, including a ground-truth check that quarantines exactly the 250 injected defects and duplicates. Tested locally and against mocked AWS; the Terraform has not yet been applied to a live account.",
+      "Batch pipeline for card-style transactions. S3, Lambda, Step Functions, and Glue clean, validate, PII-protect, and model daily files into a star schema for Athena, defined in Terraform. A ground-truth test checks that exactly the 250 injected defects and duplicates are quarantined. Tested locally and against mocked AWS; the Terraform is not yet applied to a live account.",
     tags: ["Python", "AWS", "Glue", "Athena", "Terraform", "Data Modeling"],
     github: "https://github.com/architkiran/aws-financial-data-pipeline",
     metric: { value: "190", label: "automated tests" },
@@ -83,7 +83,7 @@ export const projects: Project[] = [
     id: 6,
     title: "Real-Time Stock & Crypto Trade Pipeline",
     description:
-      "Serverless streaming pipeline: live trades from three market-data APIs flow through Kinesis, are validated against a written data contract, land in a bronze, silver, and gold S3 lake, and are served through Athena and Streamlit. A deliberate break-it phase found and fixed 21 bugs, each pinned by a regression test. The nightly quality gate passed 126 of 126 checks over 42 days of data.",
+      "Serverless streaming pipeline: live trades from three market-data APIs flow through Kinesis, are validated against a data contract, land in a bronze, silver, and gold S3 lake, and are served through Athena and Streamlit. A deliberate break-it phase found and fixed 21 bugs, and the nightly quality gate passed 126 of 126 checks over 42 days.",
     tags: ["Python", "Kinesis", "Lambda", "Glue", "Athena", "Terraform"],
     github: "https://github.com/architkiran/realtime-stock-data-pipeline",
     metric: { value: "21", label: "bugs found, fixed, and regression-tested" },

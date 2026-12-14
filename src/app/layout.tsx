@@ -10,6 +10,12 @@ export const metadata: Metadata = {
   title: "Archit Kiran Kumar | Data Analyst & Data Engineer",
   description:
     "MS Computer Science at Boston University. Data analytics and data engineering for fintech: SQL, Python, Power BI, and AWS pipelines.",
+  openGraph: {
+    title: "Archit Kiran Kumar | Data Analyst & Data Engineer",
+    description:
+      "Data analytics and data engineering for fintech: SQL, Python, Power BI, and AWS pipelines.",
+    type: "website",
+  },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

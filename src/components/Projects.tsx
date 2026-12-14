@@ -31,10 +31,10 @@ export function ProjectCard({ project, featured = false, tint }: { project: Proj
         {featured ? (
           <span className="text-[10px] tracking-[0.18em] text-ink/60 uppercase font-medium">Featured</span>
         ) : (
-          <span />
+          <span className="text-[11px] leading-snug text-ink-muted max-w-[60%]">{project.metric?.label}</span>
         )}
-        {featured && project.metric && (
-          <span className="font-serif text-3xl leading-none text-ink">{project.metric.value}</span>
+        {project.metric && (
+          <span className={`font-serif leading-none text-ink ${featured ? "text-3xl" : "text-2xl"}`}>{project.metric.value}</span>
         )}
       </div>
       <h3 className={`font-serif text-ink leading-tight mb-3 group-hover:text-accent transition-colors duration-200 ${featured ? "text-3xl" : "text-2xl"}`}>
