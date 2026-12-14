@@ -51,7 +51,7 @@ export default function Hero() {
           <motion.div style={{ y: textY, opacity }}>
             <Fade ready={ready} delay={d} className="flex items-center gap-3 text-[11px] tracking-[0.2em] uppercase text-ink-muted mb-8">
               <span className="w-1.5 h-1.5 rounded-full bg-accent animate-pulse" />
-              Data Analyst · Boston, MA
+              Data Analyst & Engineer · Boston, MA
             </Fade>
 
             <h1 className="font-serif text-[clamp(3.6rem,8.2vw,7.4rem)] leading-[0.95] tracking-[-0.02em] text-ink">
@@ -70,8 +70,8 @@ export default function Hero() {
             </h1>
 
             <Fade ready={ready} delay={d + 0.9} className="mt-8 max-w-md text-ink-muted text-base md:text-lg leading-relaxed">
-              MS Computer Science at Boston University. Previously Data Analyst at BU Spark and
-              Millicent Technologies — SQL, Python, Power BI. Open to Data Analyst roles in 2026–2027.
+              MS Computer Science at Boston University. Data Analyst at BU Spark and Millicent
+              Technologies, building SQL, Python, and Power BI reporting plus AWS data pipelines. Open to Data Analyst and Data Engineer roles across the US.
             </Fade>
 
             <Fade ready={ready} delay={d + 1.05} className="mt-10 flex flex-wrap items-center gap-3">

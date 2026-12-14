@@ -13,16 +13,16 @@ import { RevealText, FadeUp, ScrubText } from "@/components/motion/Reveal"
 const beyondTech = [
   { title: "Fitness & Discipline", text: "Regular training builds the focus and consistency that carry into my professional work." },
   { title: "Team Collaboration", text: "I thrive in collaborative environments, valuing clear communication and shared ownership." },
-  { title: "Continuous Learning", text: "Always curious — engaged with new technologies, frameworks, and ideas to expand my thinking." },
+  { title: "Continuous Learning", text: "Always curious, engaged with new technologies, frameworks, and ideas to expand my thinking." },
   { title: "Global Perspective", text: "Exposure to diverse teams and cultures has given me a broader lens on problem-solving." },
   { title: "Sustainable Living", text: "I care about sustainability and participate in community awareness programs." },
   { title: "Problem-Solving Mindset", text: "I enjoy breaking down complex problems into elegant, scalable solutions." },
 ]
 
 const paragraphs = [
-  "I'm an international student from India pursuing my Master's in Computer Science at Boston University (Class of 2027), with a deep focus on data analytics and fintech — where numbers tell stories and dashboards drive decisions.",
-  "My work sits at the intersection of rigorous data engineering and human-readable design. I believe the best analysis is the kind that gets used — and that means building tools that are not just accurate, but intuitive and clear.",
-  "Most recently a Data Analyst at BU Spark, and previously an intern at Millicent Technologies and InternPe, where I built financial dashboards, automated reconciliation pipelines, and brought structure to messy data problems that real teams depended on every day.",
+  "I'm an international student from India finishing my Master's in Computer Science at Boston University (graduating January 2027). I work on data analytics and data engineering, mostly in fintech, where a wrong number has a real cost.",
+  "I build the pipelines that make data trustworthy and the dashboards that make it usable. That means SQL and Python for validation and reconciliation, Power BI and Tableau for reporting, and AWS for pipelines that run on a schedule.",
+  "Most recently I was a Data Analyst at BU Spark, where I cut invalid ticket tags from 42% to under 12%. Before that I was a Data Analyst Intern at Millicent Technologies, where I cut reporting turnaround by 30% and built dashboards used by 1,200+ people.",
 ]
 
 const tints = ["bg-mint", "bg-sky", "bg-lilac", "bg-apricot", "bg-accent-light", "bg-card"]
@@ -53,7 +53,7 @@ export default function AboutPage() {
             </motion.div>
             <FadeUp delay={0.3} className="mt-6 inline-flex items-center gap-2 text-[11px] tracking-[0.18em] uppercase text-ink-muted">
               <span className="w-1.5 h-1.5 rounded-full bg-accent animate-pulse" />
-              Open to Data Analyst roles · 2026–2027
+              Open to Data Analyst and Data Engineer roles
             </FadeUp>
           </div>
           <div className="space-y-6 md:pt-4">

@@ -83,7 +83,7 @@ export default function ContactPage() {
       <PageHeader
         label="Get in touch"
         title="Let's talk"
-        intro="Always open to interesting conversations about data, design, or fintech. Whether it's a role, a project, or just a good idea — I'd love to hear from you."
+        intro="Always open to interesting conversations about data, design, or fintech. Whether it's a role, a project, or just a good idea, I'd love to hear from you."
       />
 
       <div className="max-w-6xl mx-auto px-6 md:px-12">
@@ -123,7 +123,7 @@ export default function ContactPage() {
                   <AnimatePresence mode="wait">
                     {status === "success" && (
                       <motion.p key="ok" initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.4, ease: EASE }} className="text-sm text-accent font-medium">
-                        Message sent — I&apos;ll be in touch soon!
+                        Message sent. I&apos;ll be in touch soon.
                       </motion.p>
                     )}
                     {status === "error" && (

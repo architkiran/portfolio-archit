@@ -7,9 +7,9 @@ import SmoothScroll from "@/components/motion/SmoothScroll"
 import { IntroProvider } from "@/components/motion/IntroProvider"
 
 export const metadata: Metadata = {
-  title: "Archit Kiran Kumar — Data & Business Analytics",
+  title: "Archit Kiran Kumar | Data Analyst & Data Engineer",
   description:
-    "MS Computer Science at Boston University. Data analytics, fintech, and turning complex data into clear decisions.",
+    "MS Computer Science at Boston University. Data analytics and data engineering for fintech: SQL, Python, Power BI, and AWS pipelines.",
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -14,7 +14,7 @@ const achievements = [
     year: "2025",
     img: "/Best-Project.jpeg",
     description:
-      "Received the Best Project Award for delivering an innovative and impactful solution as part of a four-member team — combining technical depth, creative problem-solving, and real-world applicability.",
+      "Received the Best Project Award for delivering an innovative and impactful solution as part of a four-member team, combining technical depth, creative problem-solving, and real-world applicability.",
   },
   {
     id: 2,
